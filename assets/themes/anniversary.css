@@ -1,0 +1,38 @@
+/* Anniversary Event Theme */
+
+:root {
+    --gold: #FFD700;
+    --rose-gold: #E8B4B8;
+    --champagne: #F7E7CE;
+    --deep-burgundy: #800020;
+    --cream: #FFF8F3;
+    --elegant-gray: #4A4A4A;
+}
+
+/* Override primary colors */
+body {
+    background: var(--cream);
+    color: var(--elegant-gray);
+    font-family: 'Playfair Display', serif;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--gold), var(--rose-gold));
+    color: var(--deep-burgundy);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--gold), var(--champagne));
+    color: var(--deep-burgundy);
+}
+
+/* Elegant touches */
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-weight: normal;
+}
+
+.card {
+    background: white;
+    border: 2px solid var(--gold);
+}

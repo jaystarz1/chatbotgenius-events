@@ -1,0 +1,38 @@
+/* Birthday Event Theme */
+
+:root {
+    --party-pink: #FF1493;
+    --party-purple: #9D4EDD;
+    --party-blue: #5E60CE;
+    --party-teal: #38B6FF;
+    --party-yellow: #FFD60A;
+    --party-orange: #FF6B35;
+    --dark-bg: #0B0014;
+    --text-light: #FFFFFF;
+}
+
+/* Override primary colors */
+body {
+    background: linear-gradient(135deg, var(--party-purple), var(--party-pink));
+    color: var(--text-light);
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--party-pink) 0%, var(--party-purple) 50%, var(--party-blue) 100%);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--party-yellow), var(--party-orange));
+    color: var(--dark-bg);
+}
+
+/* Party decorations */
+.confetti {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+}

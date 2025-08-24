@@ -1,0 +1,36 @@
+/* Corporate Event Theme */
+
+:root {
+    --tech-blue: #0066FF;
+    --electric-cyan: #00D4FF;
+    --deep-purple: #6B46C1;
+    --dark-bg: #0A0E27;
+    --card-bg: #1A1F3A;
+    --text-light: #E2E8F0;
+}
+
+/* Override primary colors */
+body {
+    background: var(--dark-bg);
+    color: var(--text-light);
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--tech-blue) 0%, var(--electric-cyan) 100%);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--tech-blue), var(--deep-purple));
+}
+
+.card {
+    background: var(--card-bg);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+/* Professional styling */
+.section-header {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
